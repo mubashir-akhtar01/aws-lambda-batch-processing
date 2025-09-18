@@ -1,0 +1,4 @@
+joblib
+statsmodels
+numpy==2.2.6 --only-binary=:all:
+python-dotenv
